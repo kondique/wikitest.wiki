@@ -27,3 +27,6 @@ ordered unordered disorder list:
   * bipolar disorder
 5. Impulse control and addition disorders
   + More like Zandiction disorder amirite? lel
+4. Psychotic disorders
+  * Hallucination
+  * Shizophrenia
