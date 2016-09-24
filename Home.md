@@ -19,10 +19,10 @@ Distant paragraph attempt: fail
 
 ordered unordered disorder list:  
 1. Anxiety disorders
-  * general anxiety disorder
-  - social anxiety disorder
-2. Mood disorders
-  * depression
-  * bipolar disorder
-5. Impulse control and addition disorders
-  + More like Zandiction disorder amirite? lel
+  * general anxiety disorder  
+  - social anxiety disorder  
+2. Mood disorders  
+  * depression  
+  * bipolar disorder  
+5. Impulse control and addition disorders  
+  + More like Zandiction disorder amirite? lel  
