@@ -29,4 +29,4 @@ ordered unordered disorder list:
   + More like Zandiction disorder amirite? lel
 4. Psychotic disorders
   - Hallucination
-  2. Shizophrenia
+  1. Shizophrenia
