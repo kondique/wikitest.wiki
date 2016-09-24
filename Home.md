@@ -17,6 +17,8 @@ will this get quoted?
 
 Distant paragraph attempt: fail
 
+***
+
 ordered unordered disorder list:  
 
 1. Anxiety disorders
@@ -37,3 +39,4 @@ while(true) do
     dont();
 }
 ``` 
+***My triple emphasis text***  
