@@ -30,3 +30,10 @@ ordered unordered disorder list:
 4. Psychotic disorders
   - Hallucinations
   1. Shizophrenia
+
+```c
+while(true) do
+{
+    dont();
+}
+``` 
